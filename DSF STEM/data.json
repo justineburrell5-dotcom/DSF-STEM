@@ -116,7 +116,7 @@
     { "name": "Faculty of Engineering and Computing", "abbr": "FENC", "type": "Faculty", "description": "Engineering, computing and related technology programmes." },
     { "name": "Faculty of the Built Environment", "abbr": "FOBE", "type": "Faculty", "description": "Architecture, construction, surveying and related programmes." },
     { "name": "College of Business and Management", "abbr": "COBAM", "type": "College", "description": "Business and management programmes." },
-    { "name": "Faculty of Law", "abbr": "FOL", "type": "Faculty", "description": "Law programmes." },
+    { "name": "Faculty of Law", "abbr": "FOLW", "type": "Faculty", "description": "Law programmes." },
     { "name": "Faculty of Education and Liberal Studies", "abbr": "FELS", "type": "Faculty", "description": "Education and liberal studies programmes." },
     { "name": "Faculty of Science and Sport", "abbr": "FOSS", "type": "Faculty", "description": "Science, sport and related programmes." },
     { "name": "College of Health Sciences", "abbr": "CHS", "type": "College", "description": "Health-related programmes. Verify the current structure with the university." }
